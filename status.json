@@ -1,10 +1,16 @@
 {
   "signed": false,
-  "asOf": "Dec. 6, 2026",
+  "asOf": "Dec. 7, 2026",
   "summary": "",
   "flag": "",
   "flagUrl": "",
   "reports": [
+    {
+      "date": "2026-12-04",
+      "text": "A one-on-one with Bill Guerin on Wild’s start, Quinn Hughes and deadline additions - The Athletic",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGJab3hNVDk2TklyNm5xMFdTR044R1I3enhTNFFYamUwX213ekQwbkx4aE1CMVpPMVVIQ05CNjItSWxGc1NoWDhKMGYxakx1SDFSV3NrcU1NbkR2VDQwUERYMjctcmNfTHZlM1JWNGlzc3VoNThqaldXX3lVQm5lSHp4TGJCUHBXaWhfYV9nNUlvZnRIUkczR1RZd1E5WlhEcTkyOQ?oc=5"
+    },
     {
       "date": "2026-11-23",
       "text": "The Quinn Hughes trade made the Wild a Cup contender. The Canucks’ return is still taking shape",
@@ -46,12 +52,6 @@
       "text": "Minnesota Wild GM Bill Guerin says he’s open to keeping an unsigned Quinn Hughes beyond trade deadline",
       "source": "TSN",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakNTb0t5dG10UHpqYWVYMS1acm5KRHIySmItcGFlcmRLcHY5SVktQjRyeFZuRkRoQVRaMVFpWklWOVdrOFhOOFoyWjh4bVFCY2J5YjlZcVdydjJ6SnBZR2VFbjdHakRGeVBrd3Z0VkhqVmQ3ZVh6OUZjTnlWN3RMQVEtRVZuUXJ0T1Yyam9XaTlHOHZsZ1Z5eUhwb0ltWEkwNXkycjJBUVVrM1RQME9jY3dR?oc=5"
-    },
-    {
-      "date": "2026-10-29",
-      "text": "Wild GM Bill Guerin gets brutally honest on stalled Quinn Hughes contract talks",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpZmJaNkdiRWhzYUF0YS14QnBZb2hodUlpNkNseXdNcXRndVJoTkd3UXNyU0dZazZVQVItOURBeUtIV19NTWFjVkh1Z1g2OFZkR2pvSGNsVVVVY0psbmZtLTdsLXpTYkFXNEQzb29HTXdDbnJMbUhrRy1OcUZ2QQ?oc=5"
     }
   ]
 }
