@@ -1,15 +1,27 @@
 {
   "signed": false,
-  "asOf": "Dec. 12, 2026",
+  "asOf": "Dec. 13, 2026",
   "summary": "",
   "flag": "",
   "flagUrl": "",
   "reports": [
     {
+      "date": "2026-12-13",
+      "text": "Quinn Hughes Not Worried About Contract Talks with MN Wild",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGpYbEJ5eTl2MmQ2aUdNWEltSThGbnRncVN5QmoyRlBSb29ERHVGV1BjZzdCaEZzbW5zOWs2aEFJcmhXZVJLU3NlcTZMNVY3QmFZa3BLNTdJOVFJcHk1eWdNbmpQTTNDTFpyZEs4RlRoVmNrNmpsZ1NDOG9VR3NTU0xQS0hCUVhRSE1MUHBrVQ?oc=5"
+    },
+    {
       "date": "2026-12-12",
       "text": "Wild Receive Quinn Hughes Contract Extension Update From Insider",
       "source": "Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamlvSWhpd2cyb0JvYzdSMWV1OVNWZkIyOFh0Rm0yZTZWRHZqNlYtdUYzMW9ZM1l4bnNxd0xscS1zblhaZ0lzc0JFQldnZUhNVGJKZDFnUEZubkU1Y01xVEpUMmwxaXQtOFlfUkpTcDVlZW9VWWhCaFh5MkUtcXVmdzdIWmNTb0cyS28tblBmVEU?oc=5"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "One Year Ago, Today: Canucks Trade Quinn Hughes To The Minnesota Wild",
+      "source": "The Hockey News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFZGdzhOMEV3c0RTWW9SSEVxeFdRUVdDcnhxSkt3QlJFTkFyWGhTai1NT0tlUXVtRUFZLVdTME03Y0gxUVNwZ181ZW9CVnNfeWNvSHBrUTdqZHVZLWI4eEJ4aXhCRElJWE5hT1FBNEFXSDJoQlQta1J4em13QjdHVFBYbEs1dG9JSndBTjhnSXE2azB2WlgwdlU1WElrRGFueFlzV2RxYWpNYWM4SnZLQXJCdnBtSFBUZlJEcEFuQkFEVjViYkE?oc=5"
     },
     {
       "date": "2026-12-11",
@@ -40,18 +52,6 @@
       "text": "A one-on-one with Bill Guerin on Wild’s start, Quinn Hughes and deadline additions - The Athletic",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGJab3hNVDk2TklyNm5xMFdTR044R1I3enhTNFFYamUwX213ekQwbkx4aE1CMVpPMVVIQ05CNjItSWxGc1NoWDhKMGYxakx1SDFSV3NrcU1NbkR2VDQwUERYMjctcmNfTHZlM1JWNGlzc3VoNThqaldXX3lVQm5lSHp4TGJCUHBXaWhfYV9nNUlvZnRIUkczR1RZd1E5WlhEcTkyOQ?oc=5"
-    },
-    {
-      "date": "2026-11-23",
-      "text": "The Quinn Hughes trade made the Wild a Cup contender. The Canucks’ return is still taking shape",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVENObWt1dC1EWkVpWDctdGFPeW5Vd1FwUFc3eEoyVWZ0U0NoWVBjN2RvQjFtM2RnNnUyaEdlbFFKd2VLc3llTFpEMGY4UHFseWR3U0hqdm1fb0F2bnJoYkE5WmNVQmhxSVhPWjR4ZEQ4d2g1a3pDb1JFXzlqdXVSSmlSekZkRmJGS1NxbXp4ZWVnaGxLUzJHZ00yS04?oc=5"
-    },
-    {
-      "date": "2026-11-13",
-      "text": "The case for Wild to keep Quinn Hughes past trade deadline",
-      "source": "Sportsnet.ca",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHYxT2xnRFQ1V2hFMUk4U1Zuc0c0bUw0UTROYjJlNlNrY2R1dXZ5WmNBS296VDEydnFFblFCUWNnbzRMMzJXUFlPX21sXzFuZGJkX2N5MVA0elVLaFFIOWsxMFRxZUtfcXB0NXYzU0cxcU5jSGE2Rkx2dE9TZEhjRk9vUmJld1lXMXJiUWZ0VGVpZFJqQk52dDhsS3pJYWJjbjZ5eXdjaUlVYU0xOFNVbw?oc=5"
     }
   ]
 }
